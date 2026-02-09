@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini App Hibrida</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="app-header">
+        <span id="appTitle">Inicio</span>
+    </header>
+
+    <main class="app-content">
+<!-- PANTALLA 1: INICIO -->
+        <section id="screenHome" class="screen active">
+            <div class="card">
+                <h2 class="title">Hola </h2>
+                    <p class="muted">Esta es una Mini App híbrida (HTML/CSS/JS).</p>
+                     <button id="btnGoProfile" class="btn btn-primary">
+                        Ir a Perfil
+                    </button>
+                    <button id="btnGoAbout" class="btn btn-secondary">
+                        Acerca de
+                    </button>
+
+            </div>
+        </section>
+        <section id="screenProfile" class="screen">
+            <div class="card">
+                <h2 class="title">Perfil</h2>
+                <p class="muted">Aqui mostramos informacion del usuario.</p>
+
+                <ul class="list">
+                    <li><b>Nombre:</b> Alvaro Garcia</li>
+                    <li><b>Rol:</b> Estudiante</li>
+                    <li><b>Curso:</b> Apps Moviles</li>
+                </ul>
+                <button id="btnBackHome" class="btn btn-secondary">
+                    Volver
+                </button>
+            </div>
+        </section>
+        <section id="screenAbout" class="screen">
+            <div class="card">
+                <h2 class="title">Acerca de</h2>
+                <p class="muted">
+                    Esta Mini App fue creada como práctica que fue asginada en clase
+                    para comprender las app hibridas, muestro mi perfil al presionar 
+                    el boton
+                </p>
+
+                <button id="btnBackFromAbout" class="btn btn-secondary">
+                    Volver
+                </button>
+            </div>
+        </section>
+
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+:root{
+    --pad: 14px;
+    --radius: 12px;
+    --text: #111;
+    --muted: #666;
+    --bg: #f5f6f8;
+    --card: #ffffff;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+}
+
+.app-header{
+    padding: var(--pad);
+    font-weight: 800;
+    background: var(--card);
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.app-content{ padding: var(--pad); }
+
+.card{
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: var(--pad);
+    box-shadow: 0 2px 8px rgba(0,0,0,.06);
+}
+
+.title{ margin: 0 0 6px 0; }
+.muted{ margin: 0 0 12px 0; color: var(--muted); }
+
+.list{ margin: 0 0 12px 18px; padding: 0; }
+
+
+/* --- "Pantallas" --- */
+.screen{ display: none; }
+.screen.active{ display: block; }
+/* --- Botones --- */
+.btn{
+    width: 100%;
+    border: 0;
+    border-radius: var(--radius);
+    padding: 12px;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+.btn-primary{ background: #1e5eff; color: white; }
+.btn-secondary{ background: #e9ecef; color: #111; }
+
+.btn:active{ transform: scale(0.99); }
+
+/* Mejora para pantallas grandes (opcional) */
+@media (min-width: 768px){
+    .app-content{
+        max-width: 420px;
+        margin: 0 auto;
+    }
+}
